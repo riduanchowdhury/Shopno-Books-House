@@ -1,0 +1,23 @@
+Shopno Bookshouse Sitemap
+==========================
+
+Main Pages:
+- https://shopnobookshouse.store/ (Homepage)
+- https://shopnobookshouse.store/boi-somoho (Book Fair)
+- https://shopnobookshouse.store/genre (Genres)
+- https://shopnobookshouse.store/custom-print (Custom Print)
+- https://shopnobookshouse.store/pricing (Pricing)
+- https://shopnobookshouse.store/about (About)
+- https://shopnobookshouse.store/contact (Contact)
+- https://shopnobookshouse.store/privacy-policy (Privacy Policy)
+- https://shopnobookshouse.store/refund-policy (Refund Policy)
+
+Genre Pages:
+- https://shopnobookshouse.store/genre/manga
+- https://shopnobookshouse.store/genre/ফ্যান্টাসি
+- https://shopnobookshouse.store/genre/Vagabond
+- https://shopnobookshouse.store/genre/Kaoru%20Hana%20wa%20Rin%20to%20Saku
+- https://shopnobookshouse.store/genre/Dungeon%20Meshi
+
+Last updated: 2025-12-27
+Total URLs: 13 (main pages + genre pages)
